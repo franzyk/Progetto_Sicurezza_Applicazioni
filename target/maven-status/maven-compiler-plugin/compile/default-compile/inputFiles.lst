@@ -1,0 +1,14 @@
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\utils\SecurityUtils.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\db\User.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\auth\RegisterServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\utils\FileManager.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\db\DatabaseManager.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\db\UserDAO.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\utils\PasswordUtils.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\auth\LogoutServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\IndexServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\file\HomeServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\auth\LoginServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\file\UploadServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\servlets\file\ViewServlet.java
+C:\Users\franc\Desktop\Progetto Sicurezza\src\main\java\security\filters\AuthenticationFilter.java

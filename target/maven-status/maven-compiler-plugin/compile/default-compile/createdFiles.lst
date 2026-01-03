@@ -1,0 +1,15 @@
+security\utils\FileManager.class
+security\utils\PasswordUtils.class
+security\filters\AuthenticationFilter.class
+security\servlets\file\HomeServlet$FileEntry.class
+security\db\DatabaseManager.class
+security\db\UserDAO.class
+security\servlets\file\HomeServlet.class
+security\servlets\file\UploadServlet.class
+security\servlets\auth\LoginServlet.class
+security\db\User.class
+security\servlets\auth\LogoutServlet.class
+security\utils\SecurityUtils.class
+security\servlets\IndexServlet.class
+security\servlets\auth\RegisterServlet.class
+security\servlets\file\ViewServlet.class
